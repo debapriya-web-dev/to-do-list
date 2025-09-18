@@ -1,0 +1,153 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 10px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 20px;
+  background: #4a90e2;
+  color: white;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+/* Task Form */
+.task-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.task-form input,
+.task-form button {
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+}
+
+.task-form input[type="text"] {
+  flex: 2;
+  border: 1px solid #ccc;
+}
+
+.task-form input[type="date"] {
+  flex: 1;
+  border: 1px solid #ccc;
+}
+
+.task-form button {
+  background: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.task-form button:hover {
+  background: #357ab7;
+}
+
+/* Progress Section */
+.progress-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 20px;
+  background: #ddd;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+#progress {
+  height: 100%;
+  width: 0;
+  background: #4a90e2;
+  border-radius: 10px;
+  transition: width 0.4s ease-in-out;
+}
+
+/* Task List */
+.task-list {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.task-list h2 {
+  margin-bottom: 10px;
+}
+
+.task-list ul {
+  list-style: none;
+}
+
+.task-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eef3fb;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.task-list li.completed {
+  text-decoration: line-through;
+  background: #c8e6c9;
+}
+
+.task-list button {
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.task-list button:hover {
+  background: darkred;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-form input[type="text"],
+  .task-form input[type="date"],
+  .task-form button {
+    width: 100%;
+  }
+}
